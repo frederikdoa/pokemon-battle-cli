@@ -25,15 +25,10 @@ Tidak ada sistem critical hit.
 ## Sistem Elemen
 Ada 4 elemen: **Api**, **Air**, **Tanah**, dan **Angin**.
 
-Siklus kelemahan: **Air > Api > Angin > Tanah > Air**
+![Siklus Elemen](element_cycle.jpg)
 
-Artinya:
-- Air weak terhadap Api (damage ×1.25)
-- Api weak terhadap Angin (damage ×1.25)
-- Angin weak terhadap Tanah (damage ×1.25)
-- Tanah weak terhadap Air (damage ×1.25)
-
-Kebalikannya menjadi Resist (damage ×0.75).
+Panah solid = **Weak** (damage ×1.25)  
+Panah putus-putus = **Resist** (damage ×0.75)
 
 Jika elemen penyerang dan target sama, atau tidak termasuk weak maupun resist, maka damage normal (×1.0).
 
