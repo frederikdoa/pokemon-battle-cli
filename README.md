@@ -22,13 +22,27 @@ Setiap Pokemon memiliki 6 stat:
 
 Tidak ada sistem critical hit.
 
+## Sistem Elemen
+Siklus kelemahan: **Air > Api > Angin > Tanah > Air**
+
+| Penyerang | Target | Hasil | Pengali |
+|-----------|--------|-------|---------|
+| Air | Api | Weak | ×1.25 |
+| Api | Angin | Weak | ×1.25 |
+| Angin | Tanah | Weak | ×1.25 |
+| Tanah | Air | Weak | ×1.25 |
+| Api | Air | Resist | ×0.75 |
+| Angin | Api | Resist | ×0.75 |
+| Tanah | Angin | Resist | ×0.75 |
+| Air | Tanah | Resist | ×0.75 |
+| Elemen sama / lainnya | - | Normal | ×1.0 |
+
 ## Perhitungan Damage
 ```
 damage = power × (stat serang / stat bertahan) × pengali elemen × pengali guard
 ```
 - Skill Fisik memakai Attack vs Defense
 - Skill Spesial memakai Sp. Atk vs Sp. Def
-- Pengali elemen: Weak ×1.25, Resist ×0.75, Normal ×1.0
 - Guard mengurangi damage yang diterima menjadi ×0.5
 - Hasil minimal 1
 
