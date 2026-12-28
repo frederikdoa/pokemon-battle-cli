@@ -11,12 +11,6 @@ Program ini menyimpan data trainer, Pokemon, dan skill dalam multi linked list t
 - Battle turn-based dengan opsi serang, guard, atau ganti Pokemon
 - Data contoh (Ash dan Gary) dimuat otomatis saat program dijalankan
 
-## Cara Compile dan Menjalankan
-```bash
-g++ -std=c++17 main.cpp pokemon.cpp -o pokemon_battle
-./pokemon_battle
-```
-
 ## Struktur File
 - `pokemon.h` — Deklarasi struktur data dan fungsi
 - `pokemon.cpp` — Implementasi linked list dan perhitungan damage
