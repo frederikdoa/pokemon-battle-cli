@@ -9,7 +9,6 @@ Program ini menyimpan data trainer, Pokemon, dan skill dalam multi linked list t
 - Maksimal 6 Pokemon per trainer dan 4 skill per Pokemon
 - Sistem elemen (Api, Air, Tanah, Angin) dengan pengali kelemahan
 - Battle turn-based dengan opsi serang, guard, atau ganti Pokemon
-- Validasi input dan pembersihan memori otomatis
 - Data contoh (Ash dan Gary) dimuat otomatis saat program dijalankan
 
 ## Cara Compile dan Menjalankan
