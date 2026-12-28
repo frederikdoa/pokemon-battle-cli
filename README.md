@@ -29,7 +29,7 @@ Ada 4 elemen: **Api**, **Air**, **Tanah**, dan **Angin**.
 
 Arah panah menunjukkan kelemahan. Contohnya Air lemah terhadap Api, sehingga damage yang diberikan Air ke Api menjadi ×1.25. Sebaliknya, Api kuat terhadap Air, sehingga damage yang diberikan Api ke Air menjadi ×0.75.
 
-Jika elemen penyerang dan target sama, atau tidak saling lemah, maka damage tetap normal (×1.0).
+Jika elemen penyerang dan target sama, atau tidak saling lemah (contohnya Angin lawan Air), maka damage tetap normal (×1.0).
 
 ## Perhitungan Damage
 ```
