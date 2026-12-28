@@ -27,16 +27,13 @@ Ada 4 elemen: **Api**, **Air**, **Tanah**, dan **Angin**.
 
 Siklus kelemahan: **Air > Api > Angin > Tanah > Air**
 
-| Penyerang | Target | Hasil | Pengali |
-|-----------|--------|-------|---------|
-| Air | Api | Weak | ×1.25 |
-| Api | Angin | Weak | ×1.25 |
-| Angin | Tanah | Weak | ×1.25 |
-| Tanah | Air | Weak | ×1.25 |
-| Api | Air | Resist | ×0.75 |
-| Angin | Api | Resist | ×0.75 |
-| Tanah | Angin | Resist | ×0.75 |
-| Air | Tanah | Resist | ×0.75 |
+Artinya:
+- Air weak terhadap Api (damage ×1.25)
+- Api weak terhadap Angin (damage ×1.25)
+- Angin weak terhadap Tanah (damage ×1.25)
+- Tanah weak terhadap Air (damage ×1.25)
+
+Kebalikannya menjadi Resist (damage ×0.75).
 
 Jika elemen penyerang dan target sama, atau tidak termasuk weak maupun resist, maka damage normal (×1.0).
 
