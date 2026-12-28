@@ -27,10 +27,9 @@ Ada 4 elemen: **Api**, **Air**, **Tanah**, dan **Angin**.
 
 ![Siklus Elemen](element_cycle.jpg)
 
-Panah solid = **Lemah** (damage ×1.25)  
-Panah putus-putus = **Kuat** (damage ×0.75)
+Arah panah menunjukkan kelemahan. Contohnya Air lemah terhadap Api, sehingga damage yang diberikan Air ke Api menjadi ×1.25. Sebaliknya, Api kuat terhadap Air, sehingga damage yang diberikan Api ke Air menjadi ×0.75.
 
-Jika elemen penyerang dan target sama, atau tidak termasuk lemah maupun kuat, maka damage normal (×1.0).
+Jika elemen penyerang dan target sama, atau tidak saling lemah, maka damage tetap normal (×1.0).
 
 ## Perhitungan Damage
 ```
