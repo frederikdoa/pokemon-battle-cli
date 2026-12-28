@@ -27,10 +27,10 @@ Ada 4 elemen: **Api**, **Air**, **Tanah**, dan **Angin**.
 
 ![Siklus Elemen](element_cycle.jpg)
 
-Panah solid = **Weak** (damage ×1.25)  
-Panah putus-putus = **Resist** (damage ×0.75)
+Panah solid = **Lemah** (damage ×1.25)  
+Panah putus-putus = **Kuat** (damage ×0.75)
 
-Jika elemen penyerang dan target sama, atau tidak termasuk weak maupun resist, maka damage normal (×1.0).
+Jika elemen penyerang dan target sama, atau tidak termasuk lemah maupun kuat, maka damage normal (×1.0).
 
 ## Perhitungan Damage
 ```
