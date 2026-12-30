@@ -1,7 +1,13 @@
 #include "pokemon.h"
+#include <cstdlib>
 #include <iostream>
 #include <limits>
 using namespace std;
+
+static void inputBerakhir() {
+    cout << "\nInput berakhir. Program selesai.\n";
+    exit(0);
+}
 
 int inputInt(const string &prompt, int minVal, int maxVal) {
     int x;
@@ -11,6 +17,7 @@ int inputInt(const string &prompt, int minVal, int maxVal) {
             cin.ignore(numeric_limits<streamsize>::max(), '\n');
             return x;
         }
+        if (cin.eof()) inputBerakhir();
         cout << "Input tidak valid (" << minVal << "-" << maxVal << ").\n";
         cin.clear();
         cin.ignore(numeric_limits<streamsize>::max(), '\n');
@@ -21,7 +28,7 @@ string inputText(const string &prompt) {
     string s;
     while (true) {
         cout << prompt;
-        getline(cin, s);
+        if (!getline(cin, s)) inputBerakhir();
         if (s.find_first_not_of(" \t\r\n") != string::npos) return s;
         cout << "Input tidak boleh kosong.\n";
     }
